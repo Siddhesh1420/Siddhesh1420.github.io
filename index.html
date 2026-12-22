@@ -3659,7 +3659,7 @@
 
     // 9. Interactive MCP Server Inspector (Expense Tracker FastMCP Server)
     const mcpDatabase = {
-      add_expense: "Tool: 'add_expense(date: str, amount: float, category: str, subcategory?: str, note?: str)' &bull; FastMCP: @mcp.tool() &bull; Transport: stdio / HTTP &bull; Inserts validated row into SQLite 'expenses.db' &bull; Latency: &lt;1.8ms",
+      add_expense: "Tool: 'add_expense(date: str, amount: float, category: str, subcategory?: str, note?: str)' &bull; FastMCP: @mcp.tool() &bull; Transport: stdio / HTTP &bull; Inserts validated row into SQLite 'expenses.db' ",
       summarize_expenses: "Tool: 'summarize_expenses(start_date: str, end_date: str, category?: str)' &bull; FastMCP: @mcp.tool() &bull; Aggregates spending totals [{'category': 'Food', 'total': 1250.0}, ...] &bull; Zero schema drift",
       list_expenses: "Tool: 'list_expenses(start_date: str, end_date: str)' &bull; FastMCP: @mcp.tool() &bull; Parameterized SQLite date-range SELECT &bull; Returns structured JSON array &bull; Latency: 1.2ms",
       category_resource: "Resource: 'category://taxonomy' &bull; FastMCP: @mcp.resource() &bull; Serves 'category.json' taxonomy of categories & subcategories to Claude Desktop"

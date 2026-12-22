@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Siddhesh Bansal · AI Systems & Autonomous Agent Architect</title>
-  <meta name="description" content="Siddhesh Bansal — Pre-Final Year DSAI @ IIT Bhilai (CPI 9.15/10). Architecting multi-agent state machines (LangGraph, MCP), advanced RAG pipelines (CRAG, Self-RAG, Ragas), and low-latency AI backends." />
+  <meta name="description" content="Siddhesh Bansal — Pre-Final Year DSAI @ IIT Bhilai (CPI 9.15/10). Architecting multi-agent state machines (LangGraph, MCP), RAG pipelines (adding CRAG, Self-RAG and Ragas evaluation), and AI backends." />
   
     <link rel="canonical" href="https://siddhesh1420.github.io/" />
   <meta property="og:url" content="https://siddhesh1420.github.io/" />
@@ -1912,7 +1912,7 @@
           <li><a href="#projects">Systems</a></li>
           <li><a href="#simulator">Agent DAG</a></li>
           <li><a href="#skills">Stack</a></li>
-          <li><a href="#prs">PRs</a></li>
+          <li><a href="#prs">Repos</a></li>
           <li><a href="#terminal">Terminal</a></li>
         </ul>
       </nav>
@@ -1951,7 +1951,7 @@
           </div>
 
           <h1 class="hero-title">
-            Architecting <span class="editorial-italic">autonomous state machines</span>, production RAG & low-latency AI backends.
+            Architecting <span class="editorial-italic">autonomous state machines</span>, RAG pipelines & AI backends.
           </h1>
 
           <p class="hero-summary">
@@ -2161,7 +2161,7 @@
   <!-- ==================== INTERACTIVE LAB: AGENT DAG SIMULATOR ==================== -->
   <section id="simulator" class="content-section">
     <div class="wrap">
-      <div class="section-eyebrow">LIVE RUNTIME DEMO</div>
+      <div class="section-eyebrow">INTERACTIVE SIMULATION</div>
       <h2 class="section-heading">LangGraph 4-Agent Supervisor DAG Studio</h2>
       <p class="section-desc">
         Interactive simulation of supervisor-governed agent handoffs: conditional routing, MCP tool calling, constraint verification, and Pydantic v2 structured emission.
@@ -2239,9 +2239,9 @@
   <section id="projects" class="content-section">
     <div class="wrap">
       <div class="section-eyebrow">ENGINEERING CASE STUDIES</div>
-      <h2 class="section-heading">Production Systems & Autonomous Engines</h2>
+      <h2 class="section-heading">Systems & Autonomous Engines</h2>
       <p class="section-desc">
-        Deep-dive technical dissections of deployed agent state machines, evolving RAG pipelines, fine-tuned transformer serving, and algorithmic quant alpha models.
+        Technical write-ups of agent state machines, evolving RAG pipelines, fine-tuned transformer serving, and a quantitative trading model.
       </p>
 
       <!-- Smart Project Category Filter -->
@@ -2345,10 +2345,10 @@
                 </div>
               </div>
 
-              <!-- VIEW 2: Production Agent Execution Trace -->
+              <!-- VIEW 2: Replayed agent execution trace (sample) -->
               <div class="operation-logs-console" id="tm-logs-view" style="display: none;">
                 <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; border-bottom: 1px solid var(--line); padding-bottom: 6px;">
-                  <span style="color: var(--accent); font-size: 10px; font-weight: 700;">// LIVE AGENT EXECUTION TRACE (SESSION #8492)</span>
+                  <span style="color: var(--accent); font-size: 10px; font-weight: 700;">// REPLAYED AGENT TRACE (SAMPLE SESSION)</span>
                   <button onclick="simulateLiveRun()" style="background: var(--bg-surface); border: 1px solid var(--accent); color: var(--accent); font-family: var(--font-mono); font-size: 9px; padding: 2px 7px; border-radius: 4px; cursor: pointer;">▶ REPLAY RUN</button>
                 </div>
                 <div id="tm-log-stream">
@@ -2436,8 +2436,8 @@
                   <div class="kpi-label">Dense Vector Index</div>
                 </div>
                 <div class="kpi-box">
-                  <div class="kpi-val">&lt; 1.0s</div>
-                  <div class="kpi-label">Groq Latency</div>
+                  <div class="kpi-val">Groq</div>
+                  <div class="kpi-label">LLM Inference</div>
                 </div>
                 <div class="kpi-box">
                   <div class="kpi-val cyan">RAGAS</div>
@@ -2486,7 +2486,7 @@
                 <div class="pipeline-arrow">&darr;</div>
                 <div class="pipeline-step">
                   <span class="label">4. Contextual Generation</span>
-                  <span class="spec">Groq Sub-Second Streaming</span>
+                  <span class="spec">Groq Streaming</span>
                 </div>
               </div>
 
@@ -2853,9 +2853,9 @@
             • <a onclick="runCliCmd('skills')">skills</a>       : Display structured skills matrix (or 'skills genai', 'skills ml')
             • <a onclick="runCliCmd('resume')">resume</a>       : View / open / download PDF resume
             • <a onclick="runCliCmd('mcp')">mcp</a>          : Inspect Model Context Protocol server architecture
-            • <a onclick="runCliCmd('logs')">logs</a>         : View TravelMind live production operation trace
+            • <a onclick="runCliCmd('logs')">logs</a>         : View the Operation Logs → Automation mining trace
             • <a onclick="runCliCmd('crag')">crag</a>         : View MedQuery Self-RAG, CRAG & Ragas safety pipeline
-            • <a onclick="runCliCmd('prs')">prs</a>          : View recent GitHub pull requests & contributions
+            • <a onclick="runCliCmd('prs')">prs</a>          : View my GitHub repositories
             • <a onclick="runCliCmd('now')">now</a>          : See current active focus & MCP experiments
             • <a onclick="runCliCmd('about')">about</a>        : Candidate bio, education & academic credentials
             • <a onclick="runCliCmd('contact')">contact</a>      : Open direct messaging interface / comms
@@ -2897,10 +2897,10 @@
   <!-- ==================== GITHUB PRS & CONTRIBUTIONS ==================== -->
   <section id="prs" class="content-section">
     <div class="wrap">
-      <div class="section-eyebrow">VERIFIED CODE ACTIVITY</div>
-      <h2 class="section-heading">GitHub Pull Requests & Contributions</h2>
+      <div class="section-eyebrow">REPOSITORY ACTIVITY</div>
+      <h2 class="section-heading">Pull Requests in My Own Repositories</h2>
       <p class="section-desc">
-        Tangible code contributions, multi-agent state-machine implementations, and repository updates for <a href="https://github.com/Siddhesh1420" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline;">github.com/Siddhesh1420</a>.
+        Feature work in my own projects at <a href="https://github.com/Siddhesh1420" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline;">github.com/Siddhesh1420</a>. These are not contributions to other people's projects. I am working toward my first merged open-source pull requests.
       </p>
 
       <div class="prs-container">
@@ -2908,22 +2908,22 @@
           <div class="prs-profile-badge">
             <span style="color: var(--accent); font-weight: 700;">@Siddhesh1420</span>
             <span style="color: var(--ink-tertiary);">//</span>
-            <span>PUBLIC REPOSITORIES & PRS</span>
+            <span>MY PUBLIC REPOSITORIES</span>
           </div>
           <div class="prs-live-status">
             <div class="live-dot"></div>
-            <span>LIVE GITHUB SYNC ACTIVE</span>
+            <span>PROJECT REPOSITORIES</span>
           </div>
         </div>
 
-        <!-- PR List with Real Pre-Cached Records -->
+        <!-- Feature work in own repositories (not outside contributions) -->
         <div class="pr-list" id="prListContainer">
           <div class="pr-item">
             <div class="pr-left">
-              <span class="pr-status-badge merged">MERGED</span>
+              <span class="pr-status-badge merged">SHIPPED</span>
               <div>
                 <div class="pr-title">feat: LangGraph supervisor state machine with conditional tool-retry fallbacks</div>
-                <div class="pr-repo">Siddhesh1420/TravelMind-AI &bull; main &larr; agent-supervisor-core</div>
+                <div class="pr-repo">Siddhesh1420/TravelMind-AI</div>
               </div>
             </div>
             <div class="pr-meta">
@@ -2933,10 +2933,10 @@
 
           <div class="pr-item">
             <div class="pr-left">
-              <span class="pr-status-badge merged">MERGED</span>
+              <span class="pr-status-badge merged">SHIPPED</span>
               <div>
                 <div class="pr-title">feat: FastMCP SQLite server with stdio/HTTP transports and category resources</div>
-                <div class="pr-repo">Siddhesh1420/expense-tracker-mcp-server &bull; main</div>
+                <div class="pr-repo">Siddhesh1420/expense-tracker-mcp-server</div>
               </div>
             </div>
             <div class="pr-meta">
@@ -2946,10 +2946,10 @@
 
           <div class="pr-item">
             <div class="pr-left">
-              <span class="pr-status-badge merged">MERGED</span>
+              <span class="pr-status-badge merged">SHIPPED</span>
               <div>
                 <div class="pr-title">feat: Dual UIA/DOM state machine segmenter &amp; 5132_pi direct-injection automator</div>
-                <div class="pr-repo">Siddhesh1420/operation-logs-to-automation &bull; main</div>
+                <div class="pr-repo">Siddhesh1420/operation-logs-to-automation</div>
               </div>
             </div>
             <div class="pr-meta">
@@ -2959,10 +2959,10 @@
 
           <div class="pr-item">
             <div class="pr-left">
-              <span class="pr-status-badge open">ACTIVE</span>
+              <span class="pr-status-badge open">IN PROGRESS</span>
               <div>
-                <div class="pr-title">feat: Clinical medical RAG with Cross-Encoder reranking &amp; Self-RAG reflection</div>
-                <div class="pr-repo">Siddhesh1420/medquery-ai &bull; main &larr; crag-safety-gate</div>
+                <div class="pr-title">Clinical medical RAG (reranking, CRAG and Self-RAG in progress)</div>
+                <div class="pr-repo">Siddhesh1420/medquery-ai</div>
               </div>
             </div>
             <div class="pr-meta">
@@ -2972,10 +2972,10 @@
 
           <div class="pr-item">
             <div class="pr-left">
-              <span class="pr-status-badge merged">MERGED</span>
+              <span class="pr-status-badge merged">SHIPPED</span>
               <div>
                 <div class="pr-title">infra: Fine-tuned DistilBERT transformer serving containerized via Docker Compose</div>
-                <div class="pr-repo">Siddhesh1420/Disaster-Tweet-Classifier &bull; main</div>
+                <div class="pr-repo">Siddhesh1420/Disaster-Tweet-Classifier</div>
               </div>
             </div>
             <div class="pr-meta">
@@ -3070,7 +3070,7 @@
         <div class="skill-category-card">
           <div class="skill-cat-title">// AI SERVING & TOOLS</div>
           <div class="skill-tag-cloud">
-            <span class="skill-tag-item primary">Groq Sub-Second Cloud</span>
+            <span class="skill-tag-item primary">Groq Cloud Inference</span>
             <span class="skill-tag-item primary">Ollama Local Serving</span>
             <span class="skill-tag-item">MCP Servers</span>
             <span class="skill-tag-item">React + Vite</span>
@@ -3169,10 +3169,6 @@
             <span class="comms-channel">LIVE PORTFOLIO</span>
             <span class="comms-target">siddhesh1420.github.io &rarr;</span>
           </a>
-          <div class="comms-row">
-            <span class="comms-channel">TELEPHONE</span>
-            <span class="comms-target">+91 73107 98730</span>
-          </div>
         </div>
       </div>
 
@@ -3273,7 +3269,7 @@
           </div>
           <div class="rec-project-mini">
             <h5>MedQuery AI &bull; Self-RAG, CRAG & Ragas Roadmap</h5>
-            <p>Sub-second clinical PDF question answering with reranking & reflection tokens.</p>
+            <p>Clinical PDF question answering on ChromaDB + Groq. Reranking, CRAG and Self-RAG are on the roadmap.</p>
           </div>
           <div class="rec-project-mini">
             <h5>Inter-IIT Quant Alpha &bull; 1s LOB Trading Engine</h5>
@@ -3807,7 +3803,7 @@
 • mcp          : Inspect FastMCP Expense Tracker server tools and RPC specs
 • logs         : Display Operation Logs → Automation segmentation & discovery trace
 • crag         : Inspect MedQuery Self-RAG, CRAG & Ragas safety architecture
-• prs          : Audit verified GitHub repositories and code contributions
+• prs          : List my GitHub repositories (own projects; outside PRs coming)
 • projects     : List core engineering platforms and deep-dive case studies
 • open [name]  : Navigate to case study ('open travelmind', 'open medquery', 'open automation', 'open quant', 'open tweetsense', 'open mcp')
 • skills       : Display technical capabilities (supports 'skills genai', 'skills ml')
@@ -3887,7 +3883,7 @@ Type 'open automation' or 'open logs' to navigate to SYS.03.`,
 • Embeddings: Sentence-Transformers (all-MiniLM-L6-v2)
 • scikit-learn & classical statistical learning`,
 
-      prs: `[VERIFIED GITHUB CODE REPOSITORIES — @Siddhesh1420]:
+      prs: `[GITHUB REPOSITORIES — @Siddhesh1420]:
 • TravelMind-AI               : LangGraph supervisor state machine with conditional retry
 • expense-tracker-mcp-server  : FastMCP SQLite Model Context Protocol tools & resources
 • operation-logs-to-automation: UIA / DOM state machine log segmenter discovering 5132_pi
@@ -3906,7 +3902,6 @@ GitHub Profile: https://github.com/Siddhesh1420`,
 • LinkedIn       : <a href="https://www.linkedin.com/in/siddhesh-bansal-646a98325/" target="_blank">in/siddhesh-bansal</a>
 • GitHub         : <a href="https://github.com/Siddhesh1420" target="_blank">github.com/Siddhesh1420</a>
 • Live Portfolio : <a href="https://siddhesh1420.github.io/" target="_blank">siddhesh1420.github.io</a>
-• Telephone      : +91 73107 98730
 • Form           : Click <a onclick="openContactModal()">here to open direct comms modal</a>.`
     };
 

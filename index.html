@@ -2246,12 +2246,13 @@
 
       <!-- Smart Project Category Filter -->
       <div class="project-filter-bar">
-        <button class="filter-btn active" onclick="filterProjects('all')">ALL ARCHITECTURES (5)</button>
+        <button class="filter-btn active" onclick="filterProjects('all')">ALL ARCHITECTURES (6)</button>
         <button class="filter-btn" onclick="filterProjects('agentic')">AGENTIC &amp; MCP</button>
         <button class="filter-btn" onclick="filterProjects('rag')">RAG &amp; SAFETY</button>
         <button class="filter-btn" onclick="filterProjects('automation')">PROCESS MINING &amp; RPA</button>
         <button class="filter-btn" onclick="filterProjects('quant')">QUANT ALPHA</button>
         <button class="filter-btn" onclick="filterProjects('nlp')">NLP TRANSFORMERS</button>
+        <button class="filter-btn" onclick="filterProjects('vision')">VISION &amp; EDGE ML</button>
       </div>
 
       <div class="case-studies-list" id="projectList">
@@ -2808,6 +2809,90 @@
                 <div class="pipeline-step">
                   <span class="label">4. React Dashboard</span>
                   <span class="spec">Live History Analytics</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CASE 06: GESTURA -->
+        <article class="case-study-card" data-category="vision" id="case-gestura">
+          <div class="case-header">
+            <div>
+              <div class="case-index">SYS.06 // GESTURE RECOGNITION &amp; EDGE INFERENCE</div>
+              <h3 class="case-title">Gestura &mdash; Touchless Multi-Device Gesture Control</h3>
+            </div>
+            <div class="case-header-actions">
+              <a href="https://github.com/Siddhesh1420/Gestura" target="_blank" rel="noopener noreferrer" class="case-repo-link">
+                <span>GITHUB REPO</span> &nearr;
+              </a>
+            </div>
+          </div>
+
+          <div class="case-body-grid">
+            <div class="case-narrative">
+              <div class="case-layer-block">
+                <div class="case-layer-label">// PROJECT</div>
+                <div class="case-layer-content">
+                  Team project for the DSP301 AI/ML Lab at IIT Bhilai. Control several devices and move files between them using hand gestures from a camera, with no touch input. Version 1 used a Raspberry Pi 5 as the vision hub. Version 2 removed the hub: two laptops find each other on the network and transfer files directly.
+                </div>
+              </div>
+
+              <div class="case-layer-block">
+                <div class="case-layer-label">// MY PART</div>
+                <div class="case-layer-content">
+                  I was the <strong>Machine Learning &amp; Edge Inference Lead</strong>. I designed and trained a <strong>Bidirectional LSTM gesture classifier with attention pooling</strong>, built the dataset, video-to-sequence and 5-fold augmentation pipelines, exported the model to <strong>ONNX</strong> with a numerical equivalence check, benchmarked latency, and wrote the rolling-window real-time inference engine. Teammates built the networking and the camera and spatial pipeline.
+                </div>
+              </div>
+
+              <div class="case-kpis">
+                <div class="kpi-box">
+                  <div class="kpi-val">Bi-LSTM</div>
+                  <div class="kpi-label">Gesture Classifier</div>
+                </div>
+                <div class="kpi-box">
+                  <div class="kpi-val">ONNX</div>
+                  <div class="kpi-label">Edge Inference</div>
+                </div>
+                <div class="kpi-box">
+                  <div class="kpi-val">SHA-256</div>
+                  <div class="kpi-label">Verified Transfers</div>
+                </div>
+              </div>
+
+              <div class="tech-pill-stack">
+                <span class="tech-pill active-pill">PyTorch</span>
+                <span class="tech-pill active-pill">ONNX Runtime</span>
+                <span class="tech-pill">MediaPipe</span>
+                <span class="tech-pill">OpenCV</span>
+                <span class="tech-pill">WebSockets</span>
+                <span class="tech-pill">Raspberry Pi 5</span>
+              </div>
+            </div>
+
+            <div class="arch-flow-diagram">
+              <div class="arch-panel-topbar">
+                <div class="arch-diagram-title">// GESTURE-TO-TRANSFER FLOW</div>
+              </div>
+              <div class="pipeline-steps">
+                <div class="pipeline-step">
+                  <span class="label">1. Hand Tracking</span>
+                  <span class="spec">MediaPipe Landmarks</span>
+                </div>
+                <div class="pipeline-arrow">&darr;</div>
+                <div class="pipeline-step">
+                  <span class="label">2. Gesture Classifier</span>
+                  <span class="spec cyan">Bi-LSTM + Attention (ONNX)</span>
+                </div>
+                <div class="pipeline-arrow">&darr;</div>
+                <div class="pipeline-step">
+                  <span class="label">3. Grab on Laptop A</span>
+                  <span class="spec">Metadata Ticket Queued</span>
+                </div>
+                <div class="pipeline-arrow">&darr;</div>
+                <div class="pipeline-step">
+                  <span class="label">4. Release on Laptop B</span>
+                  <span class="spec">Direct P2P, SHA-256 Checked</span>
                 </div>
               </div>
             </div>
@@ -3805,7 +3890,7 @@
 • crag         : Inspect MedQuery Self-RAG, CRAG & Ragas safety architecture
 • prs          : List my GitHub repositories (own projects; outside PRs coming)
 • projects     : List core engineering platforms and deep-dive case studies
-• open [name]  : Navigate to case study ('open travelmind', 'open medquery', 'open automation', 'open quant', 'open tweetsense', 'open mcp')
+• open [name]  : Navigate to case study ('open travelmind', 'open medquery', 'open automation', 'open quant', 'open tweetsense', 'open gestura', 'open mcp')
 • skills       : Display technical capabilities (supports 'skills genai', 'skills ml')
 • now          : Active architecture explorations, MCP servers, and learning goals
 • about        : Academic background, institution, CPI, and engineering manifesto
@@ -3861,7 +3946,8 @@ Type 'open automation' or 'open logs' to navigate to SYS.03.`,
 2. MedQuery AI           : Clinical medical RAG with Self-RAG & RAGAS [type: 'open medquery']
 3. Operation Logs → RPA  : Process mining & work-unit segmentation (F1 0.899) [type: 'open automation']
 4. 1s LOB Quant Alpha    : Inter-IIT High Prep 1 (Rank 10 All-IITs) [type: 'open quant']
-5. TweetSense            : Fine-tuned DistilBERT inference on AWS EC2 [type: 'open tweetsense']`,
+5. TweetSense            : Fine-tuned DistilBERT inference on AWS EC2 [type: 'open tweetsense']
+6. Gestura               : Touchless gesture control, Bi-LSTM + ONNX (team project) [type: 'open gestura']`,
 
       skills: `[TECHNICAL SKILLS ROUTING TABLE]:
 • AGENTIC & GENAI  : LangGraph, FastMCP, Model Context Protocol, Multi-Agent DAGs, LangChain, Pydantic v2
@@ -3949,6 +4035,9 @@ GitHub Profile: https://github.com/Siddhesh1420`,
       } else if (cmd === 'open tweetsense' || cmd === 'tweetsense') {
         const el = document.getElementById('case-tweetsense');
         if (el) el.scrollIntoView({ behavior: 'smooth' });
+      } else if (cmd === 'open gestura' || cmd === 'gestura') {
+        const el = document.getElementById('case-gestura');
+        if (el) el.scrollIntoView({ behavior: 'smooth' });
       } else if (cmd === 'open quant' || cmd === 'quant') {
         const el = document.getElementById('case-quant');
         if (el) el.scrollIntoView({ behavior: 'smooth' });
@@ -4009,7 +4098,7 @@ GitHub Profile: https://github.com/Siddhesh1420`,
         } else if (e.key === 'Tab') {
           e.preventDefault();
           const current = cliInputField.value.toLowerCase().trim();
-          const candidates = ['recruiter', 'resume', 'mcp', 'logs', 'crag', 'projects', 'skills', 'skills genai', 'skills ml', 'prs', 'now', 'about', 'contact', 'clear', 'open medquery', 'open travelmind', 'open tweetsense', 'open quant'];
+          const candidates = ['recruiter', 'resume', 'mcp', 'logs', 'crag', 'projects', 'skills', 'skills genai', 'skills ml', 'prs', 'now', 'about', 'contact', 'clear', 'open medquery', 'open travelmind', 'open tweetsense', 'open quant', 'open gestura'];
           const match = candidates.find(c => c.startsWith(current));
           if (match) {
             cliInputField.value = match;

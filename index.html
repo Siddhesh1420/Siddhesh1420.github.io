@@ -2076,7 +2076,7 @@
             <div class="now-tag">01 // MODEL CONTEXT PROTOCOL</div>
             <h4>FastMCP Expense Tracker Server</h4>
             <p>
-              Engineered a production <strong>Model Context Protocol (MCP)</strong> server with <strong>FastMCP</strong> and <strong>SQLite</strong>. Exposes 5 structured CRUD and aggregation tools over <code>stdio</code> (Claude Desktop) and <code>HTTP transport</code> for autonomous LLM agents.
+              Built a <strong>Model Context Protocol (MCP)</strong> server with <strong>FastMCP</strong> and <strong>SQLite</strong>. Exposes 5 structured CRUD and aggregation tools over <code>stdio</code> (Claude Desktop) and <code>HTTP transport</code> for autonomous LLM agents.
             </p>
           </div>
         </div>
@@ -2121,7 +2121,7 @@
               Expense Tracker MCP Server (FastMCP + SQLite)
             </h4>
             <p style="font-size: 13px; color: var(--ink-secondary); margin: 4px 0 0 0;">
-              Production MCP server exposing SQLite CRUD &amp; aggregation tools to LLM clients (Claude Desktop &amp; autonomous agents) via <code>stdio</code> and <code>HTTP transport</code>.
+              MCP server exposing SQLite CRUD &amp; aggregation tools to LLM clients (Claude Desktop &amp; autonomous agents) via <code>stdio</code> and <code>HTTP transport</code>.
             </p>
           </div>
           <div style="display: flex; gap: 8px; align-items: center;">
@@ -2152,7 +2152,7 @@
 
         <div class="mcp-inspect-screen" id="mcpInspectOutput">
           <span class="mcp-json-tag">[FastMCP / JSON-RPC 2.0]</span>
-          <span id="mcpInspectText">Tool: 'add_expense(date: str, amount: float, category: str, subcategory?: str, note?: str)' &bull; Transport: stdio / HTTP &bull; Writes to SQLite 'expenses.db' &bull; Latency: &lt;1.8ms</span>
+          <span id="mcpInspectText">Tool: 'add_expense(date: str, amount: float, category: str, subcategory?: str, note?: str)' &bull; Transport: stdio / HTTP &bull; Writes to SQLite 'expenses.db'</span>
         </div>
       </div>
     </div>
@@ -2421,7 +2421,7 @@
               <div class="case-layer-block">
                 <div class="case-layer-label">// ARCHITECTURE & RAG SAFETY ROADMAP</div>
                 <div class="case-layer-content">
-                  Currently expanding the production ChromaDB + Groq engine into a <strong>multi-layered clinical safety & precision architecture</strong>:
+                  Currently expanding the existing ChromaDB + Groq engine into a <strong>multi-layered clinical safety & precision architecture</strong>:
                   <ul style="margin-top: 8px; margin-left: 20px; font-size: 13.5px; line-height: 1.6; color: var(--ink-secondary);">
                     <li><strong style="color: var(--ink);">Cross-Encoder Reranking:</strong> BGE-Reranker re-scoring top-50 vector matches to surface the true top-5 context chunks.</li>
                     <li><strong style="color: var(--ink);">Corrective RAG (CRAG):</strong> Heuristic grading loop triggering autonomous web-search query expansion if chunk confidence &lt; 0.70.</li>
@@ -2665,7 +2665,7 @@
               <div class="case-layer-block">
                 <div class="case-layer-label">// PROBLEM STATEMENT</div>
                 <div class="case-layer-content">
-                  Extracting non-random alpha from high-frequency 1-second Limit Order Book (LOB) data while avoiding regime shifts and over-fitting across different market volatility regimes.
+                  Extracting non-random alpha from high-frequency 1-second Limit Order Book (LOB) data while avoiding regime shifts and over-fitting across different market volatility regimes. Competition result; the code is not public.
                 </div>
               </div>
 
@@ -3300,7 +3300,7 @@
 
       <!-- 10-Second Recruiter Technical Summary -->
       <div class="rec-summary-callout">
-        <strong>10-SECOND SUMMARY:</strong> Pre-final year B.Tech in Data Science & Artificial Intelligence at <strong>IIT Bhilai (CPI: 9.15/10)</strong>. Specializes in building production-oriented <strong>multi-agent state machines (LangGraph, MCP)</strong>, advanced <strong>RAG pipelines (ChromaDB, CRAG, reranking, Ragas)</strong>, and low-latency transformer serving on AWS EC2. Ranked <strong>10th All-IITs</strong> in quantitative trading algorithms at Inter-IIT Tech Meet 14.0.
+        <strong>10-SECOND SUMMARY:</strong> Pre-final year B.Tech in Data Science & Artificial Intelligence at <strong>IIT Bhilai (CPI: 9.15/10)</strong>. Builds <strong>multi-agent state machines (LangGraph, MCP)</strong>, <strong>RAG pipelines (ChromaDB; reranking, CRAG and Ragas evaluation in progress)</strong>, and transformer inference on AWS EC2. Ranked <strong>10th All-IITs</strong> in quantitative trading algorithms at Inter-IIT Tech Meet 14.0.
       </div>
 
       <div class="rec-grid-2">
@@ -3941,9 +3941,9 @@ Type 'open automation' or 'open logs' to navigate to SYS.03.`,
 3. Self-RAG: Emitting [IsSupported] & [IsRelevant] critique tokens to prune hallucination
 4. RAGAS Framework: Faithfulness, Answer Relevance & Context Recall automated CI gates.`,
 
-      projects: `[CORE SYSTEMS & PRODUCTION ENGINES]:
+      projects: `[CORE SYSTEMS & PROJECTS]:
 1. TravelMind AI         : Multi-agent supervisor DAG trip planner [type: 'open travelmind']
-2. MedQuery AI           : Clinical medical RAG with Self-RAG & RAGAS [type: 'open medquery']
+2. MedQuery AI           : Clinical medical RAG (CRAG, Self-RAG & Ragas in progress) [type: 'open medquery']
 3. Operation Logs → RPA  : Process mining & work-unit segmentation (F1 0.899) [type: 'open automation']
 4. 1s LOB Quant Alpha    : Inter-IIT High Prep 1 (Rank 10 All-IITs) [type: 'open quant']
 5. TweetSense            : Fine-tuned DistilBERT inference on AWS EC2 [type: 'open tweetsense']
